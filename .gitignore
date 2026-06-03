@@ -1,0 +1,15 @@
+# Temporary files
+.tmp/
+*.pdf
+
+
+# Gradle build directories
+.gradle/
+.out/
+
+# IDE files
+.idea/
+.vscode/
+
+# Target build directories
+.target/
