@@ -1,7 +1,7 @@
 # Temporary files
 .tmp/
 *.pdf
-bank_data.ser.ser
+bank_data.ser
 
 # Log files
 logs/
