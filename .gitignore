@@ -1,7 +1,11 @@
 # Temporary files
 .tmp/
 *.pdf
+bank_data.ser.ser
 
+# Log files
+logs/
+.logs/
 
 # Gradle build directories
 .gradle/
@@ -13,3 +17,4 @@
 
 # Target build directories
 .target/
+target

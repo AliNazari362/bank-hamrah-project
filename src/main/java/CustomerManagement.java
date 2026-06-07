@@ -19,7 +19,7 @@ public class CustomerManagement implements Serializable {
     }
 
     public Map<String, Customer> getCustomers() {
-        return Collections.unmodifiableMap(customersMap);
+        return customersMap;
     }
 
     /**

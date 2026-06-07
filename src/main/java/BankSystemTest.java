@@ -265,7 +265,7 @@ public class BankSystemTest {
 
         assertEquals(
                 before.subtract(
-                        new BigDecimal("102.0")),
+                        new BigDecimal("102.00")),
                 checkingAcc.getAccountBalance());
     }
 
@@ -318,7 +318,7 @@ public class BankSystemTest {
 
         assertEquals(
                 checkingBefore.subtract(
-                        new BigDecimal("102.0")),
+                        new BigDecimal("102.00")),
                 checkingAcc.getAccountBalance());
 
         assertEquals(
@@ -375,7 +375,7 @@ public class BankSystemTest {
                         account.getFee() / 100.0));
 
         assertEquals(
-                new BigDecimal("2.0"),
+                new BigDecimal("2.00"),
                 fee);
     }
 

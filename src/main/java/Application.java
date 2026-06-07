@@ -1,8 +1,9 @@
+import javax.sound.midi.SysexMessage;
 import java.util.Scanner;
 
 /**
  * Application bootstrapper.
- *
+ * <p>
  * Initializes resources and
  * starts the interactive session.
  */
@@ -24,7 +25,7 @@ public class Application {
         Scanner scanner = new Scanner(System.in);
         CustomerSession session = new CustomerSession();
         while (true) {
-            if(!session.handleSession(scanner)) break;
+            if (!session.handleSession(scanner)) break;
         }
     }
 }
